@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">FocusLock</string>
+    <string name="a11y_desc">ফোকাস সময়ে হোয়াইটলিস্টের বাইরের অ্যাপ বন্ধ করে দেয়।</string>
+</resources>
